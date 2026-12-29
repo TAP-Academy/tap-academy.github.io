@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAP Academy</title>
+  <script>
+    (function () {
+      var p = window.location.pathname || "";
+      var match = p.match(/^\/r\/([^\/?#]+)/i);
+      if (match && match[1]) {
+        var code = decodeURIComponent(match[1]);
+        window.location.replace("/r/?code=" + encodeURIComponent(code));
+      } else {
+        window.location.replace("/");
+      }
+    })();
+  </script>
+</head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, sans-serif; padding: 2rem; text-align: center;">
+  <p>Redirecting to TAP Academy...</p>
+</body>
+</html>
